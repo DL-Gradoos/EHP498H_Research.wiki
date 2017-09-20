@@ -24,7 +24,9 @@ http://pgbovine.net/publications/Codechella-multiuser-program-visualizations_VLH
 * Creators design goals are chat, shared multiple cursors, and synchronized code editing and visualizations
 * Learning was occurring at the lower three levels of Bloom’s taxonomy: remembering, understanding, and applying knowledge
   * Bottom three ideals are the most basic forms of learning
- 
+
+ ![Bloom Taxonomy](http://www.nwlink.com/~donclark/hrd/learning/id/bloom_taxonomy.jpg)
+
 * Limitations
   * No controlled experiments
   * No demographic data
