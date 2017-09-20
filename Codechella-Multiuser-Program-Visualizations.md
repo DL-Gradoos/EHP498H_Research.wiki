@@ -1,6 +1,3 @@
-# Codechella Multiuser Program Visualizations (Using Python Tutor)
-
-
 http://pgbovine.net/publications/Codechella-multiuser-program-visualizations_VLHCC-2015.pdf
 
 * Codechella aims to bring in-person interaction to an online setting
