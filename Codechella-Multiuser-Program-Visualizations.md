@@ -1,4 +1,4 @@
-http://pgbovine.net/publications/Codechella-multiuser-program-visualizations_VLHCC-2015.pdf
+[Codechella: Multi-User Program Visualizations for Real-Time Tutoring and Collaborative Learning](http://pgbovine.net/publications/Codechella-multiuser-program-visualizations_VLHCC-2015.pdf)
 
 * Codechella aims to bring in-person interaction to an online setting
 * Challenges:
