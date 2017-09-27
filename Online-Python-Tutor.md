@@ -1,4 +1,4 @@
-http://pgbovine.net/publications/Online-Python-Tutor-web-based-program-visualization_SIGCSE-2013.pdf
+[Online Python Tutor: Embeddable Web-Based Program Visualization for CS Education](http://pgbovine.net/publications/Online-Python-Tutor-web-based-program-visualization_SIGCSE-2013.pdf)
 
 * Can write python programs in web browser
 * Step forwards/backwards through execution to view runtime state of data structures
