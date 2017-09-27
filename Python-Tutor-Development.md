@@ -1,6 +1,6 @@
 [Python Tutor Overview for Developers](https://github.com/pgbovine/OnlinePythonTutor/blob/master/v3/docs/developer-overview.md)
 
-[List of product ideas from their github](https://github.com/pgbovine/OnlinePythonTutor/blob/master/v3/docs/project-ideas.md)
+[List of Python Tutor Project Idea](https://github.com/pgbovine/OnlinePythonTutor/blob/master/v3/docs/project-ideas.md)
 * Pure Python backend
 * HTML/CSS/JavaScript frontend
 * pg_logger.py and pg_encoder.py are the main files for modifying the backend
