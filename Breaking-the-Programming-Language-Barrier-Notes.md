@@ -1,6 +1,11 @@
-### Full research paper can be found at ACM's online digital library. [Click Me!][Research Paper 1]
+### Full research paper can be found at ACM's online digital library.
 
+[Breaking the Programming Language Barrier][Research Paper 1]
 
+### Summary  
+Ville was created to help experts tutor and teach multiple students, who are novices to programming, at one time. The program contains a dashboard of student environments that are placed in a grid system. This tile system is dynamically updated depending on the student's responsiveness. The students are equipped with a text editor, visual debugger (that runs on PythonTutor) and a chat that can privately directly message the instructor.
+
+### Notes  
 _**Section 1**_  
 * Picking a first programming language is difficult
   * Industry languages tend to be overly complex and carry a large syntactical baggage of definitions and structures
