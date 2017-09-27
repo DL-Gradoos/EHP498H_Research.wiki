@@ -1,4 +1,5 @@
-http://delivery.acm.org.csulb.idm.oclc.org/10.1145/2570000/2567873/p185-obrien.pdf?ip=132.174.251.70&id=2567873&acc=ACTIVE%20SERVICE&key=F26C2ADAC1542D74%2E1C65B2AA18EFC5C5%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=981339094&CFTOKEN=94840921&__acm__=1504678476_24a562d99b8117314f02f963c15e92dc
+[Java tutor: bootstrapping with python to learn Java](http://dx.doi.org.csulb.idm.oclc.org/10.1145/2556325.2567873)
+
 * Students often learn to program in scripting languages like Python
 * Later they take more advanced classes like Java
 * This transition can be challenging
