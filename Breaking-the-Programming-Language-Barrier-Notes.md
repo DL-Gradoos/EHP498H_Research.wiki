@@ -3,7 +3,7 @@
 [Breaking the Programming Language Barrier][Research Paper 1]
 
 ### Summary  
-Ville was created to help experts tutor and teach multiple students, who are novices to programming, at one time. The program contains a dashboard of student environments that are placed in a grid system. This tile system is dynamically updated depending on the student's responsiveness. The students are equipped with a text editor, visual debugger (that runs on PythonTutor) and a chat that can privately directly message the instructor.
+Due to the fact that the transition from Python to Java can be difficult (static typing, scope rules, etc.), students need a way to help see the differences. Ville was then created to help students visualize those differences by providing a side by side comparison of both Python and Java code. This allows for a student to better understand how syntax differs between two languages and how to code in both.
 
 ### Notes  
 _**Section 1**_  
