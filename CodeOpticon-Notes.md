@@ -1,3 +1,9 @@
+_Link to complete [CodeOpticon Paper][Paper]_
+
+### Summary  
+Codeopticon was created to help experts tutor and teach multiple students, who are novices to programming, at one time. The program contains a dashboard of student environments that are placed in a grid system. This tile system is dynamically updated depending on the student's responsiveness. The students are equipped with a text editor, visual debugger (that runs on PythonTutor) and a chat that can privately directly message the instructor.
+
+### Notes  
 _**Abstract**_
 * One-on-one tutoring from human expert is great to overcome learning barriers
 * Way more learners than experts
@@ -64,7 +70,5 @@ _**Dynamic Tile Reshuffling**_
 * Adding more rows would only add to the confusion as scrolling would be introduced
 * Fragmentation would occur due to learners arriving and leaving at unpredictable times. Some tiles would be super busy, others would be inactive and / or empty
 * To minimize scrolling and fragmentation, dynamic reshuffling was introduced.
-
-_Link to complete [CodeOpticon Paper][Paper]_
 
 [Paper]: http://pgbovine.net/publications/Codeopticon-one-to-many-tutoring-interface_UIST-2015.pdf
